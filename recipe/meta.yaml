@@ -3,7 +3,7 @@
 
 package:
   name: r-eulerr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 9286ac29c0de4af63e5f20af4cc422336693cedd9159eb5418fdb9281657ffab
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
